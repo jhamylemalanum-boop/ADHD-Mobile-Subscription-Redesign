@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.phone {
+  background: #ffffff;
+  width: 360px;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Progress */
+.progress span {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.bar {
+  background: #ddd;
+  height: 6px;
+  border-radius: 3px;
+  margin-top: 6px;
+}
+
+.fill {
+  width: 50%;
+  height: 100%;
+  background: #4caf50;
+  border-radius: 3px;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* Plan Cards */
+.plan {
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.plan.selected {
+  border-color: #4caf50;
+  background: #f1fff4;
+}
+
+.plan h2 {
+  margin-bottom: 10px;
+}
+
+.plan ul {
+  list-style: none;
+  padding: 0;
+}
+
+.plan li {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+/* Button */
+.action {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* Justification */
+.justification {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #555;
+}
